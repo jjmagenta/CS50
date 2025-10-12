@@ -1,0 +1,23 @@
+{
+	"name": "django-dev",
+	"image": "mcr.microsoft.com/devcontainers/python:3.12",
+	"features": {
+	  "ghcr.io/devcontainers/features/git:1": {},
+	  "ghcr.io/devcontainers/features/github-cli:1": {}
+	},
+	"customizations": {
+	  "vscode": {
+		"extensions": [
+		  "ms-python.python",
+		  "ms-python.debugpy",
+		  "ms-azuretools.vscode-docker",
+		  "github.vscode-pull-request-github",
+		  "eamodio.gitlens"
+		]
+	  }
+	},
+	"postCreateCommand": "python -m pip install --upgrade pip && pip install django",
+	"forwardPorts": [8000],
+	"remoteUser": "vscode"
+  }
+  
