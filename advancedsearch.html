@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Google Search</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="advancedstyles.css">
+    </head>
+    <body>  
+       <div id="navbar">
+                <a href="imagesearch.html">Image Search</a><br>
+                <a href="advancedsearch.html">Advanced Search</a>            
+        </div>
+        <img src =images/googlelogo.png alt="Google Logo" height="46" width="130"/>
+        <div id="container">
+            <form action="https://www.google.com/search">
+                <div class="row">
+                  <label for="id1">all these words</label>
+                  <input id="id1" type="text" name="q">
+                </div>
+              
+                <div class="row">
+                  <label for="id2">the exact word or phrase</label>
+                  <input id="id2" type="text" name="as_epq">
+                </div>
+              
+                <div class="row">
+                  <label for="id3">any of these words</label>
+                  <input id="id3" type="text" name="as_oq">
+                </div>
+              
+                <div class="row">
+                  <label for="id4">none of these words</label>
+                  <input id="id4" type="text" name="as_eq">
+                </div>
+              
+                <input id="inputbutton" type="submit" value="Google Search">
+              </form>
+               
+            </div>
+    </body>
+</html>
